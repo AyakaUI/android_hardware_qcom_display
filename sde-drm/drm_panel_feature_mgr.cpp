@@ -72,6 +72,7 @@
 #include <cstring>
 #include <regex>
 #include <inttypes.h>
+#include <mutex>
 
 #include "drm_panel_feature_mgr.h"
 

@@ -42,6 +42,7 @@
 #include <iterator>
 #include <chrono>
 #include <thread>
+#include <mutex>
 
 #include "drm_master.h"
 

@@ -65,6 +65,7 @@
 
 #include <string>
 #include <vector>
+#include <mutex>
 
 #include "device_impl.h"
 

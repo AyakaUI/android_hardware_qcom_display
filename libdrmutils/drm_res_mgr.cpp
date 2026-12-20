@@ -28,6 +28,7 @@
 */
 
 #include <errno.h>
+#include <mutex>
 
 #include "drm_master.h"
 #include "drm_res_mgr.h"

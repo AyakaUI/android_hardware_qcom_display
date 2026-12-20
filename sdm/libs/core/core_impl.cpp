@@ -40,6 +40,7 @@
 #include <private/hw_info_interface.h>
 #include <map>
 #include <vector>
+#include <mutex>
 
 #include "color_manager.h"
 #include "core_impl.h"

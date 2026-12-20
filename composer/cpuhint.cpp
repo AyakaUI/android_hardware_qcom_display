@@ -38,6 +38,7 @@
 #include <dlfcn.h>
 #include <thread>
 #include <utils/debug.h>
+#include <mutex>
 
 #include "cpuhint.h"
 #include "hwc_debugger.h"

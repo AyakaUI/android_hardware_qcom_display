@@ -26,6 +26,7 @@
 #include <memory>
 #include <aidl/android/hardware/graphics/composer3/BnComposer.h>
 #include <utils/Mutex.h>
+#include <mutex>
 #include "QtiComposer3Client.h"
 #include "AidlComposerClient.h"
 #include "DisplayConfigAIDL.h"

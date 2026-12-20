@@ -32,6 +32,7 @@
 
 #include <hardware/gralloc1.h>
 #include <hardware/hardware.h>
+#include <mutex>
 #include "gr_buf_mgr.h"
 
 struct private_module_t {

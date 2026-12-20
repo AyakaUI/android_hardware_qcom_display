@@ -44,6 +44,7 @@
 #include <string>
 #include <utility>
 #include <vector>
+#include <mutex>
 
 #include "hwc_display.h"
 #include "hwc_debugger.h"

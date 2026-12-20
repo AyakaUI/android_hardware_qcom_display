@@ -41,6 +41,7 @@
 #include <string>
 #include <utility>
 #include <vector>
+#include <mutex>
 #include "display_null.h"
 #include "histogram_collector.h"
 #include "hwc_buffer_allocator.h"

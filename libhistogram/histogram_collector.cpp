@@ -36,6 +36,7 @@
 #include <display/drm/msm_drm_pp.h>
 #include <xf86drm.h>
 #include <xf86drmMode.h>
+#include <mutex>
 
 #include "histogram_collector.h"
 #include "ringbuffer.h"

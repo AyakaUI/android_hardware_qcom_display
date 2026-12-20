@@ -102,6 +102,7 @@
 #include <utility>
 #include <vector>
 #include <limits>
+#include <mutex>
 
 #include "hw_device_drm.h"
 

@@ -37,6 +37,7 @@
 #include <utility>
 #include <vector>
 #include <fstream>
+#include <mutex>
 
 #include "gr_adreno_info.h"
 #include "gr_buf_descriptor.h"

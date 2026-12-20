@@ -49,6 +49,7 @@
 #include <memory>
 #include <atomic>
 #include <core/display_interface.h>
+#include <mutex>
 
 #include "hwc_callbacks.h"
 #include "hwc_layers.h"

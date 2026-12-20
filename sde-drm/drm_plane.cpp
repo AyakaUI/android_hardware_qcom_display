@@ -81,6 +81,7 @@
 #include <utility>
 #include <vector>
 #include <algorithm>
+#include <mutex>
 
 #include "drm_utils.h"
 #include "drm_plane.h"

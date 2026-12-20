@@ -30,6 +30,7 @@
 #include <sstream>
 #include <iomanip>
 #include <string>
+#include <mutex>
 #include "file_finder_oem_extension.h"
 
 #define __CLASS__ "FileFinderOemExtn"

@@ -48,6 +48,7 @@
 #include "gr_utils.h"
 #include <QtiGrallocPriv.h>
 #include <QtiGrallocDefs.h>
+#include <mutex>
 #include "qd_utils.h"
 
 int gralloc_device_open(const struct hw_module_t *module, const char *name, hw_device_t **device);

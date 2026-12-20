@@ -30,6 +30,7 @@
 #include <aidl/vendor/qti/hardware/display/composer3/BnQtiComposer3Client.h>
 #include <aidl/android/hardware/graphics/composer3/BnComposerClient.h>
 #include <aidlcommonsupport/NativeHandle.h>
+#include <mutex>
 #include "hwc_session.h"
 #include "AidlComposerHandleImporter.h"
 #include "AidlComposerServiceWriter.h"

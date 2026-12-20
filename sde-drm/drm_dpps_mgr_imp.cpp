@@ -30,6 +30,7 @@
 #include <cstring>
 #include <errno.h>
 #include <drm_logger.h>
+#include <mutex>
 
 #include "libdrm_macros.h"
 #include "drm/drm_fourcc.h"

@@ -40,6 +40,7 @@
 #include <core/sdm_types.h>
 #include <utils/sys.h>
 #include <utils/Timers.h>
+#include <mutex>
 
 namespace sdm {
 

@@ -34,6 +34,7 @@
  * SPDX-License-Identifier: BSD-3-Clause-Clear
  */
 
+#include <mutex>
 #include "DisplayConfigAIDL.h"
 
 using ::aidl::android::hardware::common::NativeHandle;

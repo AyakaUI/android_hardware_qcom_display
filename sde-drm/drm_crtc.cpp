@@ -41,6 +41,7 @@
 #include <string>
 #include <vector>
 #include <utility>
+#include <mutex>
 
 #include "drm_utils.h"
 #include "drm_crtc.h"

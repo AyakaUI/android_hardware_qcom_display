@@ -30,6 +30,7 @@
 #include <drm_logger.h>
 
 #include <string.h>
+#include <mutex>
 #include "drm_atomic_req.h"
 #include "drm_connector.h"
 #include "drm_crtc.h"

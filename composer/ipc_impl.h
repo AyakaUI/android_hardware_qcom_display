@@ -41,6 +41,7 @@
 #include <aidl/vendor/qti/hardware/display/demura/IDemuraFileFinder.h>
 #include <android/binder_manager.h>
 #include <thread>
+#include <mutex>
 
 #include "qrtr_client_interface.h"
 #include "vm_interface.h"

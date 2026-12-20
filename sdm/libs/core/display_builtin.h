@@ -46,6 +46,7 @@
 #include <private/hw_events_interface.h>
 #include <string>
 #include <vector>
+#include <mutex>
 
 #include "display_base.h"
 #include "drm_interface.h"

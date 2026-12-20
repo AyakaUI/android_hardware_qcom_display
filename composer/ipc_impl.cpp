@@ -38,6 +38,7 @@
 #include <log/log.h>
 #include <utils/sys.h>
 #include <cstring>
+#include <mutex>
 
 #include "ipc_impl.h"
 

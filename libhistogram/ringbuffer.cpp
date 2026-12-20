@@ -18,6 +18,7 @@
 #include <unistd.h>
 #include <algorithm>
 #include <iostream>
+#include <mutex>
 
 #include "ringbuffer.h"
 

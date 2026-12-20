@@ -45,6 +45,7 @@
 #include <map>
 #include <string>
 #include <vector>
+#include <mutex>
 
 #include "hwc_display_builtin.h"
 #include "hwc_color_mode_stc.h"

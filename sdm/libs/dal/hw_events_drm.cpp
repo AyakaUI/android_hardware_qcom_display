@@ -86,6 +86,7 @@
 #include <utility>
 #include <vector>
 #include <string>
+#include <mutex>
 
 #include "hw_events_drm.h"
 

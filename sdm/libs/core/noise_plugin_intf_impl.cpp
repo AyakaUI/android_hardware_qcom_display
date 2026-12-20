@@ -30,6 +30,7 @@
 
 #include "noise_plugin_intf_impl.h"
 #include <private/noise_plugin_dbg.h>
+#include <mutex>
 
 #define __CLASS__ "NoisePlugInIntfImpl"
 

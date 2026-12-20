@@ -46,6 +46,7 @@
 #include <string>
 #include <thread>
 #include <vector>
+#include <mutex>
 
 #include "hwc_buffer_allocator.h"
 #include "hwc_session.h"

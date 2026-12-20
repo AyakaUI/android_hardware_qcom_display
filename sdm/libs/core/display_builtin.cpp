@@ -44,6 +44,7 @@
 #include <map>
 #include <string>
 #include <vector>
+#include <mutex>
 
 #include "display_builtin.h"
 #include "drm_interface.h"

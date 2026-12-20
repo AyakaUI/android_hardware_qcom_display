@@ -66,6 +66,7 @@
 #include <vector>
 #include <map>
 #include <utility>
+#include <mutex>
 
 #include "comp_manager.h"
 #include "strategy.h"

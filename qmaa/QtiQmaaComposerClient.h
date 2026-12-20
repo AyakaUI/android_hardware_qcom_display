@@ -36,6 +36,7 @@
 #include <vector>
 #include <string>
 #include <unistd.h>
+#include <mutex>
 
 #include "QtiQmaaComposerCommandBuffer.h"
 #include "QtiQmaaComposerHandleImporter.h"

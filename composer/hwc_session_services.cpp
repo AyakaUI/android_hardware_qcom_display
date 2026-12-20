@@ -42,6 +42,7 @@
 #include <string>
 #include <QtiGralloc.h>
 #include <aidlcommonsupport/NativeHandle.h>
+#include <mutex>
 
 #include "hwc_buffer_sync_handler.h"
 #include "hwc_session.h"

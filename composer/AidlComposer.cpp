@@ -24,6 +24,7 @@
 #include "AidlComposer.h"
 #include "android/binder_auto_utils.h"
 #include <android/binder_ibinder_platform.h>
+#include <mutex>
 
 namespace aidl {
 namespace vendor {

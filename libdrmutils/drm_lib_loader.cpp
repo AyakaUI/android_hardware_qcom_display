@@ -28,6 +28,7 @@
 */
 
 #include <dlfcn.h>
+#include <mutex>
 
 #include "drm_lib_loader.h"
 
